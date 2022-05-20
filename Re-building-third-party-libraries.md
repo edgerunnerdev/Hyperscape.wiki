@@ -27,3 +27,5 @@ Requirements: [MSYS2](https://www.msys2.org) and [YASM](https://yasm.tortall.net
 13. Change the C/C++ Code Generation Runtime Library to `Multi-threaded Debug (/MTd)`.
 14. Change the Target Name to `vpxmtd`.
 15. Build both the Debug and the Release configurations.
+16. Copy the Debug files from e.g. `C:\msys64\home\Pedro\libvpx-1.11.0\x64\Debug` to `Genesis\libs\libvpx-v1.11.0\lib\x64\Debug`.
+17. Copy the Release files from e.g. `C:\msys64\home\Pedro\libvpx-1.11.0\x64\Release` to `Genesis\libs\libvpx-v1.11.0\lib\x64\Release`.
